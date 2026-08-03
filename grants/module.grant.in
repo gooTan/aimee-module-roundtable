@@ -1,0 +1,9 @@
+version=1
+principal_class=1
+principal_ref=21
+uid=self
+executable=@CMAKE_INSTALL_FULL_BINDIR@/aimee-module-roundtable
+publish=
+subscribe=
+request=
+serve=9473
