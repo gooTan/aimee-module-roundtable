@@ -6,4 +6,4 @@ executable=@CMAKE_INSTALL_FULL_BINDIR@/aimee-module-roundtable
 publish=
 subscribe=
 request=
-serve=9473
+serve=9473,9474,9475

@@ -2,11 +2,10 @@
 
 This is the independent `roundtable` source-ownership repository.
 
-It builds `aimee-module-roundtable` as a separate process for the
-server bus. Its generated grant serves exactly the
-declared stage event kinds. The boundary adapter returns typed
-`capability_absent` until the owned implementation is ported behind it; it never
-echoes a request or reports false success.
+It builds `aimee-module-roundtable` as a separate Go process for the
+server bus. The exported repository includes the
+exact canonical Go bus client/runtime snapshot and its repository-owned handler;
+the retained C adapter is a wire-parity fixture, not the production executable.
 
 The daemon admits the process only when its installed absolute executable path,
 UID, principal class, principal reference, and event-kind grants match the

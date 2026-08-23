@@ -3,6 +3,7 @@
   "module": "roundtable",
   "classification": "optional",
   "execution": "process",
+  "runtime": "go",
   "placements": [
     "server"
   ],
@@ -13,9 +14,19 @@
       "id": 1,
       "name": "roundtable-deliberation",
       "event_kind": 9473
+    },
+    {
+      "id": 2,
+      "name": "roundtable-review",
+      "event_kind": 9474
+    },
+    {
+      "id": 3,
+      "name": "roundtable-chunk-plan",
+      "event_kind": 9475
     }
   ],
-  "source_sha256": "369d18a2e7e44c0e8e7b50b35a5a65f3acb3314ac324eab71f7cb19955e488f3",
+  "source_sha256": "6a702d27d826174c4d881b5500dde628c6a6aed8e60f786a297564ee7cee3c62",
   "owned_files": [
     "src/modules/roundtable/module.yaml",
     "src/modules/roundtable/delegate_ensemble.c",
@@ -25,10 +36,11 @@
     "src/modules/roundtable/roundtable_pipeline_capture.c",
     "src/modules/roundtable/roundtable_pipeline_chunk.c",
     "src/modules/roundtable/roundtable_pipeline_eval.c",
-    "src/modules/roundtable/roundtable_provider.c",
     "src/modules/roundtable/roundtable_preset.c",
     "src/modules/roundtable/roundtable_seat_resolve.c",
     "src/modules/roundtable/roundtable_verify.c",
+    "src/modules/roundtable/roundtable_review_panel.c",
+    "src/modules/roundtable/module_adapter.c",
     "src/modules/roundtable/delegate_ensemble.h",
     "src/modules/roundtable/delegate_ensemble_internal.h",
     "src/modules/roundtable/roundtable_activation.h",
@@ -40,6 +52,8 @@
     "src/modules/roundtable/roundtable_seat_resolve.h",
     "src/modules/roundtable/roundtable_types.h",
     "src/modules/roundtable/roundtable_verify.h",
+    "src/modules/roundtable/include/aimee/roundtable/module_api.h",
+    "src/modules/roundtable/include/aimee/roundtable/review_panel.h",
     "src/tests/test_delegate_ensemble.c",
     "src/tests/test_roundtable_chair.c",
     "src/tests/test_roundtable_pipeline_capture.c",
@@ -48,6 +62,34 @@
     "src/tests/test_roundtable_preset.c",
     "src/tests/test_roundtable_seat_resolve.c",
     "src/tests/test_roundtable_verify.c",
-    "docs/modules/roundtable.md"
+    "docs/modules/roundtable.md",
+    "server-go/modules/roundtable/chunk.go",
+    "server-go/modules/roundtable/panel/analysis.go",
+    "server-go/modules/roundtable/panel/artifact.go",
+    "server-go/modules/roundtable/panel/audit.go",
+    "server-go/modules/roundtable/panel/chairman.go",
+    "server-go/modules/roundtable/panel/contract.go",
+    "server-go/modules/roundtable/panel/convene.go",
+    "server-go/modules/roundtable/panel/delegate.go",
+    "server-go/modules/roundtable/panel/discussion.go",
+    "server-go/modules/roundtable/panel/response.go",
+    "server-go/modules/roundtable/panel/result.go",
+    "server-go/modules/roundtable/panel/store.go",
+    "server-go/modules/roundtable/review.go",
+    "server-go/modules/roundtable/reviewer.go",
+    "server-go/modules/roundtable/roundtable.go",
+    "server-go/modules/roundtable/capacity_integration_test.go",
+    "server-go/modules/roundtable/chunk_test.go",
+    "server-go/modules/roundtable/panel/analysis_test.go",
+    "server-go/modules/roundtable/panel/artifact_test.go",
+    "server-go/modules/roundtable/panel/capacity_test.go",
+    "server-go/modules/roundtable/panel/chairman_test.go",
+    "server-go/modules/roundtable/panel/convene_request_test.go",
+    "server-go/modules/roundtable/panel/discussion_test.go",
+    "server-go/modules/roundtable/panel/response_test.go",
+    "server-go/modules/roundtable/panel/store_test.go",
+    "server-go/modules/roundtable/review_test.go",
+    "server-go/modules/roundtable/reviewer_test.go",
+    "server-go/modules/roundtable/roundtable_test.go"
   ]
 }
